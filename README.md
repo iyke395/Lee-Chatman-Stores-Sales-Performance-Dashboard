@@ -3,7 +3,7 @@
 > A 3-page dark theme Power BI dashboard analyzing sales, merchandise performance, and customer behaviour across local and international markets
 
 
----
+---,
 
 ## Dashboard Preview
 
